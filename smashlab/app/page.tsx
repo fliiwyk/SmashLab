@@ -13,33 +13,37 @@ export default function Home() {
       
       {/* BACKGROUND GLOW */}
       <div className="absolute top-[-100px] left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-red-500/20 blur-[150px] rounded-full"></div>
-       
-      <header className="relative z-20 border-b border-white/10 backdrop-blur-sm">
+      
+      <header className="relative z-20 border-b border-white/10 backdrop-blur-sm bg-black/20">
         <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-          <img src="/logo.svg" alt="SmashLab" className="h-16" />
+          <img src="/logo.svg" alt="SmashLab" className="h-16 w-auto" />
 
-          <nav className="hidden md:flex items-center gap-8 text-sm text-white/80">
-            <a href="#concept" className="hover:text-white transition">
+          <nav className="hidden md:flex items-center gap-10 text-sm text-white/75">
+            <a href="#concept" className="hover:text-white transition relative group">
               Concept
+              <span className="absolute left-0 -bottom-2 h-[2px] w-0 bg-red-500 transition-all duration-300 group-hover:w-full"></span>
             </a>
-            <a href="#fonctionnement" className="hover:text-white transition">
+            <a href="#fonctionnement" className="hover:text-white transition relative group">
               Fonctionnement
+              <span className="absolute left-0 -bottom-2 h-[2px] w-0 bg-red-500 transition-all duration-300 group-hover:w-full"></span>
             </a>
-            <a href="#coachs" className="hover:text-white transition">
+            <a href="#coachs" className="hover:text-white transition relative group">
               Coachs
+              <span className="absolute left-0 -bottom-2 h-[2px] w-0 bg-red-500 transition-all duration-300 group-hover:w-full"></span>
             </a>
           </nav>
 
-          <div className="flex items-center gap-3">
-            <button className="hidden sm:inline-flex px-4 py-2 rounded-lg border border-white/10 bg-white/5 hover:bg-white/10 transition">
+          <div className="flex items-center gap-4">
+            <button className="hidden sm:inline-flex px-5 py-3 rounded-xl border border-white/10 bg-white/5 hover:bg-white/10 transition">
               Devenir coach
             </button>
-            <button className="bg-red-500/20 backdrop-blur px-4 py-2 rounded-lg hover:bg-red-500/40 transition border border-red-500/20">
+            <button className="px-5 py-3 rounded-xl bg-red-600 hover:bg-red-500 transition shadow-[0_0_20px_rgba(255,0,0,0.25)]">
               Connexion
             </button>
           </div>
         </div>
       </header>
+          
 
 
       {/* HERO */}
