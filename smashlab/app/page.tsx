@@ -1,23 +1,46 @@
 export default function Home() {
+  
+  
+  const benefits = [
+    "Des coachs spécialisés selon ton niveau",
+    "Un accompagnement personnalisé",
+    "Des profils clairs et rassurants",
+    "Une progression plus rapide et mieux structurée"
+  ]
+  
   return (
     <main className="relative min-h-screen text-white flex flex-col justify-between bg-gradient-to-b from-zinc-950 via-zinc-900 to-black overflow-hidden">
       
       {/* BACKGROUND GLOW */}
       <div className="absolute top-[-100px] left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-red-500/20 blur-[150px] rounded-full"></div>
-      
-      <header className="flex justify-between items-center px-6 py-4 bg-transparent relative z-20">
-  
-  <img
-    src="/logo.svg"
-    alt="SmashLab"
-    className="h-16"
-  />
+       
+      <header className="relative z-20 border-b border-white/10 backdrop-blur-sm">
+        <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+          <img src="/logo.svg" alt="SmashLab" className="h-16" />
 
-  <button className="bg-red-500/20 backdrop-blur px-4 py-2 rounded-lg hover:bg-red-500/40 transition">
-    Connexion
-  </button>
+          <nav className="hidden md:flex items-center gap-8 text-sm text-white/80">
+            <a href="#concept" className="hover:text-white transition">
+              Concept
+            </a>
+            <a href="#fonctionnement" className="hover:text-white transition">
+              Fonctionnement
+            </a>
+            <a href="#coachs" className="hover:text-white transition">
+              Coachs
+            </a>
+          </nav>
 
-</header>
+          <div className="flex items-center gap-3">
+            <button className="hidden sm:inline-flex px-4 py-2 rounded-lg border border-white/10 bg-white/5 hover:bg-white/10 transition">
+              Devenir coach
+            </button>
+            <button className="bg-red-500/20 backdrop-blur px-4 py-2 rounded-lg hover:bg-red-500/40 transition border border-red-500/20">
+              Connexion
+            </button>
+          </div>
+        </div>
+      </header>
+
 
       {/* HERO */}
       <section className="relative flex flex-col items-center justify-center text-center px-6 flex-1 overflow-hidden">
